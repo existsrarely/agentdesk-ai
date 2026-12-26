@@ -1,0 +1,10 @@
+{
+  "app_name": "AgentDesk AI",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "default_workflow": [
+    "planner",
+    "hooks",
+    "summarizer"
+  ]
+}
