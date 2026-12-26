@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><title>AgentDesk AI</title>
+<style>body{font-family:system-ui;background:#0f172a;color:#fff;max-width:900px;margin:40px auto;padding:20px}button,input,select{padding:12px;border-radius:10px;border:0}button{background:#f59e0b;font-weight:700}.card{background:#1e293b;padding:16px;border-radius:14px;margin:12px 0}</style>
+<h1>🤖 AgentDesk AI</h1><p>Build AI workflows. Run locally. No key needed.</p>
+<input id=t value="learn DSA with C++" style=width:60%>
+<select id=s><option>planner</option><option>hooks</option><option>summarizer</option><option>study</option></select>
+<button onclick=add()>Add node</button><button onclick=run()>Run workflow</button>
+<div id=nodes></div><div id=out></div>
+<script>let steps=['planner'];function render(){nodes.innerHTML=steps.map((s,i)=>`<div class=card>${i+1}. ${s}</div>`).join('')}function add(){steps.push(s.value);render()}async function run(){let r=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:t.value,steps})});let d=await r.json();out.innerHTML=d.results.map(x=>`<div class=card><b>${x.agent}</b><p>${x.output}</p></div>`).join('')}render()</script>
