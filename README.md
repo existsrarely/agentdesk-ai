@@ -17,3 +17,11 @@ Config in `config.json` is respected: app name, host, port, default workflow.
 python3 -m unittest discover -s tests -v
 ```
 MIT License.
+
+## Feedback welcome
+Try it, open an issue with what worked or broke, or suggest one improvement. Honest feedback is more useful than a star — but a star helps other people find it.
+
+## More projects
+- [Ask First — safe shopping agent](https://github.com/existsrarely/safe-shop-agent) — compares sample listings and stops for approval before any payment step (demo only, no payment code).
+- [AgentDesk AI](https://github.com/existsrarely/agentdesk-ai) — visual AI-agent workflow builder that runs locally, demo mode needs no API key.
+- [Delivia](https://github.com/existsrarely/Delivia) — route-matched food delivery prototype for highway travellers, hand-off only at safe pull-over points (SIH 2026, Team VisionX).
